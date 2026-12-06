@@ -16,20 +16,12 @@
             --text-main: #cbd5e1;
             --text-muted: #64748b;
             --border-color: #2d3748;
-            
-            /* Tier Colors */
             --tier-s: #ff7f7f;
             --tier-a: #ffbf7f;
             --tier-b: #ffff7f;
             --tier-c: #7fff7f;
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             background-color: var(--bg-dark);
             background-image: radial-gradient(circle at 50% 0%, #1a2234 0%, var(--bg-dark) 70%);
@@ -39,22 +31,17 @@
             min-height: 100vh;
             padding-bottom: 4rem;
         }
-
-        /* Header & Audio Control */
         header {
             text-align: center;
             padding: 3.5rem 1.5rem 2rem;
             border-bottom: 1px solid var(--border-color);
-            position: relative;
         }
-
         .dream-nail-icon {
             font-size: 2rem;
             color: var(--accent-dream);
             margin-bottom: 0.5rem;
             text-shadow: 0 0 15px rgba(246, 173, 85, 0.6);
         }
-
         h1 {
             font-family: 'Cinzel', serif;
             font-size: 3rem;
@@ -63,15 +50,12 @@
             text-transform: uppercase;
             text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
         }
-
         .subtitle {
             color: var(--text-muted);
             font-size: 1.1rem;
             margin-top: 0.5rem;
             letter-spacing: 1px;
         }
-
-        /* Music Player Button */
         .music-btn {
             margin-top: 1.5rem;
             background: rgba(255, 255, 255, 0.05);
@@ -87,25 +71,16 @@
             align-items: center;
             gap: 8px;
         }
-
         .music-btn:hover {
             background: var(--accent-dream);
             color: var(--bg-dark);
             box-shadow: 0 0 15px rgba(246, 173, 85, 0.5);
         }
-
         .music-btn.playing {
             background: rgba(246, 173, 85, 0.15);
             box-shadow: 0 0 12px rgba(246, 173, 85, 0.3);
         }
-
-        /* Controls & Filters */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
-        }
-
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
         .controls {
             display: flex;
             flex-wrap: wrap;
@@ -114,13 +89,7 @@
             gap: 1rem;
             margin: 2rem 0;
         }
-
-        .filter-group {
-            display: flex;
-            gap: 0.5rem;
-            flex-wrap: wrap;
-        }
-
+        .filter-group { display: flex; gap: 0.5rem; flex-wrap: wrap; }
         .filter-btn {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
@@ -132,13 +101,11 @@
             font-weight: 600;
             transition: all 0.2s;
         }
-
         .filter-btn:hover, .filter-btn.active {
             border-color: #fff;
             background: #232a3d;
             color: #fff;
         }
-
         .search-box {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
@@ -148,19 +115,12 @@
             width: 260px;
             font-size: 0.95rem;
         }
-
-        .search-box:focus {
-            outline: none;
-            border-color: var(--accent-dream);
-        }
-
-        /* Charm Cards Grid */
+        .search-box:focus { outline: none; border-color: var(--accent-dream); }
         .charm-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
             gap: 1.5rem;
         }
-
         .charm-card {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
@@ -171,14 +131,12 @@
             flex-direction: column;
             justify-content: space-between;
         }
-
         .charm-card:hover {
             transform: translateY(-4px);
             background: var(--bg-card-hover);
             border-color: #4a5568;
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
         }
-
         .card-header {
             display: flex;
             justify-content: space-between;
@@ -187,19 +145,8 @@
             border-bottom: 1px solid rgba(255,255,255,0.06);
             padding-bottom: 0.8rem;
         }
-
-        .charm-title {
-            font-family: 'Cinzel', serif;
-            font-size: 1.3rem;
-            color: #fff;
-        }
-
-        .notches {
-            display: flex;
-            gap: 4px;
-            margin-top: 5px;
-        }
-
+        .charm-title { font-family: 'Cinzel', serif; font-size: 1.3rem; color: #fff; }
+        .notches { display: flex; gap: 4px; margin-top: 5px; }
         .notch {
             width: 10px;
             height: 10px;
@@ -207,7 +154,6 @@
             background: var(--accent-soul);
             box-shadow: 0 0 6px #fff;
         }
-
         .tier-badge {
             font-family: 'Cinzel', serif;
             font-weight: 800;
@@ -216,18 +162,11 @@
             border-radius: 5px;
             color: #0a0c12;
         }
-
         .tier-S { background-color: var(--tier-s); box-shadow: 0 0 10px rgba(255, 127, 127, 0.4); }
         .tier-A { background-color: var(--tier-a); box-shadow: 0 0 10px rgba(255, 191, 127, 0.4); }
         .tier-B { background-color: var(--tier-b); }
         .tier-C { background-color: var(--tier-c); }
-
-        .charm-desc {
-            font-size: 0.95rem;
-            color: var(--text-main);
-            margin-bottom: 1.2rem;
-        }
-
+        .charm-desc { font-size: 0.95rem; color: var(--text-main); margin-bottom: 1.2rem; }
         .charm-ranking-note {
             font-size: 0.88rem;
             color: #94a3b8;
@@ -236,7 +175,6 @@
             padding-left: 0.8rem;
             border-left: 2px solid var(--accent-dream);
         }
-
         .charm-location {
             background: rgba(0, 0, 0, 0.3);
             padding: 0.75rem;
@@ -244,7 +182,6 @@
             font-size: 0.85rem;
             color: var(--accent-lifeblood);
         }
-
         .charm-location strong {
             color: #fff;
             display: block;
@@ -253,7 +190,6 @@
             text-transform: uppercase;
             letter-spacing: 1px;
         }
-
         @media (max-width: 600px) {
             h1 { font-size: 2rem; }
             .controls { flex-direction: column; align-items: stretch; }
@@ -267,7 +203,7 @@
         <div class="dream-nail-icon">✦</div>
         <h1>Dreamnail Wiki</h1>
         <p class="subtitle">Hollow Knight Charm Tier List, Effects & Hallownest Locations</p>
-        <button id="musicToggle" class="music-btn">
+        <button id="musicToggle" class="music-btn" type="button">
             <span id="musicIcon">♪</span> <span id="musicText">Play Hallownest Ambience</span>
         </button>
     </header>
@@ -275,24 +211,19 @@
     <main class="container">
         <div class="controls">
             <div class="filter-group">
-                <button class="filter-btn active" data-tier="ALL">All Charms</button>
-                <button class="filter-btn" data-tier="S">S-Tier</button>
-                <button class="filter-btn" data-tier="A">A-Tier</button>
-                <button class="filter-btn" data-tier="B">B-Tier</button>
-                <button class="filter-btn" data-tier="C">C-Tier</button>
+                <button class="filter-btn active" data-tier="ALL" type="button">All Charms</button>
+                <button class="filter-btn" data-tier="S" type="button">S-Tier</button>
+                <button class="filter-btn" data-tier="A" type="button">A-Tier</button>
+                <button class="filter-btn" data-tier="B" type="button">B-Tier</button>
+                <button class="filter-btn" data-tier="C" type="button">C-Tier</button>
             </div>
             <input type="text" id="searchInput" class="search-box" placeholder="Search charms or locations...">
         </div>
 
-        <div id="charmGrid" class="charm-grid">
-            <!-- Charms are injected here by JavaScript -->
-        </div>
+        <div id="charmGrid" class="charm-grid"></div>
     </main>
 
     <script>
-        // ==========================================
-        // CHARM DATABASE (Edit or add more here!)
-        // ==========================================
         const charms = [
             {
                 name: "Unbreakable Strength",
@@ -308,9 +239,19 @@
                 notches: 3,
                 description: "Allows the bearer to slash much more rapidly with their nail.",
                 rankingReason: "Massively boosts both DPS and Soul generation. Pairs amazingly with Unbreakable Strength.",
-                location: "Found in Kingdom's Edge, hidden behind a breakable floor in a secret room below the Oro's hut area."
+                location: "Found in Kingdom's Edge, hidden behind a breakable floor in a secret room below Oro's hut area."
             },
             {
                 name: "Shaman Stone",
                 tier: "S",
                 notches: 3,
+                description: "Increases the power and size of spells, dealing significantly more damage to foes.",
+                rankingReason: "The undisputed king of spell builds. Turns Abyss Shriek and Descending Dark into boss-melters.",
+                location: "Bought from Charm Lover Salubra in the Forgotten Crossroads for 220 Geo."
+            },
+            {
+                name: "Mark of Pride",
+                tier: "A",
+                notches: 3,
+                description: "Greatly increases the range of the bearer's nail, allowing them to strike foes from further away.",
+                rankingReason: "Provides incredible spacing, safety, and easier pogoing during platforming and boss fights.",
