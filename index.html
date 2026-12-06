@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hollow Knight Videoer</title>
+    <title>Dreamnail Wiki</title>
     <link href="https://googleapis.com" rel="stylesheet">
     <style>
         body {
@@ -11,21 +11,77 @@
             color: #e6edf3;
             font-family: sans-serif;
             margin: 0;
-            padding: 20px;
+            padding: 0;
             text-align: center;
         }
-        h1, h2 {
+        header {
+            background: linear-gradient(180deg, #1a1025 0%, #0b0e14 100%);
+            padding: 40px 20px 20px;
+            border-bottom: 1px solid #3a224d;
+        }
+        h1 {
             font-family: 'Cinzel', serif;
-            letter-spacing: 2px;
+            letter-spacing: 3px;
+            color: #f8d7ff;
+            text-shadow: 0 0 15px rgba(232, 121, 249, 0.5);
+            margin: 0 0 10px;
+        }
+        p.subtitle {
+            color: #b4a5c7;
+            margin: 0 0 25px;
+        }
+        /* Menu styling */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        nav button {
+            background-color: #161b26;
+            color: #e6edf3;
+            border: 1px solid #4c2c66;
+            padding: 10px 20px;
+            font-family: 'Cinzel', serif;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: all 0.2s ease;
+        }
+        nav button:hover, nav button.active {
+            background-color: #5b2c82;
+            border-color: #e879f9;
             color: #ffffff;
+            box-shadow: 0 0 12px rgba(232, 121, 249, 0.4);
+        }
+        /* Video kort */
+        main {
+            padding: 20px;
         }
         .video-container {
             max-width: 800px;
-            margin: 40px auto;
+            margin: 30px auto;
             background: #141a24;
             padding: 20px;
             border-radius: 8px;
             border: 1px solid #2b3648;
+        }
+        .video-container h2 {
+            font-family: 'Cinzel', serif;
+            color: #f3e8ff;
+            margin-top: 0;
+        }
+        .tag {
+            display: inline-block;
+            background: #2e1a40;
+            color: #e879f9;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
         }
         iframe {
             width: 100%;
@@ -37,14 +93,59 @@
 </head>
 <body>
 
-    <h1>HALLOWNEST ARKIVET</h1>
-    <p>Mine bedste kampe, guides og gennemspilninger i Hollow Knight</p>
+    <header>
+        <h1>DREAMNAIL WIKI</h1>
+        <p class="subtitle">Udforsk Hallownests hemmeligheder, bosser og historier</p>
+        
+        <!-- Navigatiomsmenu -->
+        <nav>
+            <button class="active" onclick="filterVideos('alle', this)">Alle videoer</button>
+            <button onclick="filterVideos('bosses', this)">Boss Fights</button>
+            <button onclick="filterVideos('lore', this)">Lore & Historie</button>
+            <button onclick="filterVideos('guides', this)">Guides & Charms</button>
+        </nav>
+    </header>
 
-    <div class="video-container">
-        <h2>Hornet Boss Fight</h2>
-        <!-- Udskift VIDEO_ID med koden fra dit YouTube-link -->
-        <iframe src="https://youtube.com" allowfullscreen></iframe>
-    </div>
+    <main>
+        <!-- VIDEO 1 (Kategori: bosses) -->
+        <div class="video-container" data-category="bosses">
+            <span class="tag">Boss Fight</span>
+            <h2>Hornet Protector</h2>
+            <iframe src="https://youtube.com" allowfullscreen></iframe>
+        </div>
+
+        <!-- VIDEO 2 (Kategori: lore) -->
+        <div class="video-container" data-category="lore">
+            <span class="tag">Lore & Historie</span>
+            <h2>Historien om The Pale King</h2>
+            <iframe src="https://youtube.com" allowfullscreen></iframe>
+        </div>
+
+        <!-- VIDEO 3 (Kategori: guides) -->
+        <div class="video-container" data-category="guides">
+            <span class="tag">Guides & Charms</span>
+            <h2>Sådan finder du alle Charms</h2>
+            <iframe src="https://youtube.com" allowfullscreen></iframe>
+        </div>
+    </main>
+
+    <script>
+        function filterVideos(category, btn) {
+            // Opdater aktiv knap i menuen
+            document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            // Vis eller skjul videoer baseret på kategori
+            const videos = document.querySelectorAll('.video-container');
+            videos.forEach(video => {
+                if (category === 'alle' || video.getAttribute('data-category') === category) {
+                    video.style.display = 'block';
+                } else {
+                    video.style.display = 'none';
+                }
+            });
+        }
+    </script>
 
 </body>
 </html>
