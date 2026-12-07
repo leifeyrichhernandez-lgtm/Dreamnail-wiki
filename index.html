@@ -30,7 +30,6 @@
             color: #b4a5c7;
             margin: 0 0 25px;
         }
-        /* Menu styling */
         nav {
             display: flex;
             justify-content: center;
@@ -55,7 +54,6 @@
             color: #ffffff;
             box-shadow: 0 0 12px rgba(232, 121, 249, 0.4);
         }
-        /* Video kort */
         main {
             padding: 20px;
         }
@@ -97,7 +95,6 @@
         <h1>DREAMNAIL WIKI</h1>
         <p class="subtitle">De bedste Hollow Knight: Silksong gameplays, bosser og walkthroughs</p>
         
-        <!-- Navigationsmenu -->
         <nav>
             <button class="active" onclick="filterVideos('alle', this)">Alle videoer</button>
             <button onclick="filterVideos('gameplay', this)">Gameplay</button>
@@ -108,42 +105,36 @@
     </header>
 
     <main>
-        <!-- VIDEO 1: Gameplay -->
         <div class="video-container" data-category="gameplay">
             <span class="tag">Gameplay</span>
             <h2>Silksong Gameplay - De første 14 minutter</h2>
-            <iframe src="https://youtube.com" allowfullscreen></iframe>
+            <iframe src="https://youtube-nocookie.com" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 
-        <!-- VIDEO 2: Trailers & DLC -->
         <div class="video-container" data-category="trailers">
             <span class="tag">Trailers & DLC</span>
             <h2>Hollow Knight: Silksong - Sea of Sorrow Trailer</h2>
-            <iframe src="https://youtube.com" allowfullscreen></iframe>
+            <iframe src="https://youtube-nocookie.com" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 
-        <!-- VIDEO 3: Boss Fights -->
         <div class="video-container" data-category="bosses">
             <span class="tag">Boss Fights</span>
             <h2>Act 1 Finale & Bosser</h2>
-            <iframe src="https://youtube.com" allowfullscreen></iframe>
+            <iframe src="https://youtube-nocookie.com" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 
-        <!-- VIDEO 4: 100% Walkthrough -->
         <div class="video-container" data-category="walkthrough">
             <span class="tag">100% Walkthrough</span>
             <h2>Fuld 100% Walkthrough (Alle 3 Acts & Bosser)</h2>
-            <iframe src="https://youtube.com" allowfullscreen></iframe>
+            <iframe src="https://youtube-nocookie.com" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
     </main>
 
     <script>
         function filterVideos(category, btn) {
-            // Opdater aktiv knap i menuen
             document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
 
-            // Vis eller skjul videoer baseret på kategori
             const videos = document.querySelectorAll('.video-container');
             videos.forEach(video => {
                 if (category === 'alle' || video.getAttribute('data-category') === category) {
